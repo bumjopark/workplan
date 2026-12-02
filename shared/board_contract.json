@@ -1,0 +1,116 @@
+{
+  "taskTypes": [
+    "FE",
+    "BE",
+    "기획",
+    "디자인",
+    "기타"
+  ],
+  "limits": {
+    "people": 100,
+    "categories": 100,
+    "tasks": 1000,
+    "leaves": 1000,
+    "reservedTimes": 1000,
+    "holidays": 366,
+    "plan": 10000,
+    "duration": 260,
+    "notes": 4000,
+    "calendarSpan": 366,
+    "schedulePersonDays": 300000,
+    "calendarChecks": 1000000,
+    "taskDepth": 3,
+    "taskOwner": 160,
+    "hoursPerMonth": 1000
+  },
+  "hierarchyErrors": {
+    "parent": "상위 업무 ID를 확인해 주세요.",
+    "missing": "상위 업무가 존재하지 않습니다.",
+    "category": "상위 업무는 같은 카테고리에 있어야 합니다.",
+    "cycle": "업무의 상위 관계가 순환합니다.",
+    "depth": "업무 계층은 카테고리 아래 최대 3단계입니다.",
+    "assignment": "하위 업무가 있는 요약 업무에는 직접 배정할 수 없습니다."
+  },
+  "fields": {
+    "board": [
+      "name",
+      "startDate",
+      "people",
+      "categories",
+      "tasks",
+      "leaves",
+      "holidays",
+      "isExample",
+      "plan",
+      "allowOverlap",
+      "reservedTimes",
+      "hoursPerMonth"
+    ],
+    "people": [
+      "id",
+      "name",
+      "color",
+      "dailyMinutes"
+    ],
+    "categories": [
+      "id",
+      "name"
+    ],
+    "tasks": [
+      "id",
+      "title",
+      "code",
+      "type",
+      "categoryId",
+      "assigneeIds",
+      "duration",
+      "earliestStart",
+      "notes",
+      "status",
+      "progress",
+      "participation",
+      "allocations",
+      "load",
+      "parentId",
+      "owner",
+      "deliverable",
+      "acceptance",
+      "milestone"
+    ],
+    "leaves": [
+      "id",
+      "personId",
+      "start",
+      "end",
+      "label",
+      "reschedule"
+    ],
+    "holidays": [
+      "date",
+      "name"
+    ],
+    "reservedTimes": [
+      "id",
+      "personId",
+      "start",
+      "end",
+      "label"
+    ],
+    "participation": [
+      "personId",
+      "startDay",
+      "days"
+    ],
+    "allocations": [
+      "id",
+      "assigneeIds",
+      "duration",
+      "earliestStart"
+    ],
+    "plan": [
+      "taskId",
+      "days",
+      "notBefore"
+    ]
+  }
+}

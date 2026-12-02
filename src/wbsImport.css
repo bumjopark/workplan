@@ -1,0 +1,87 @@
+.wbs-import .import-settings {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.wbs-import .import-settings .field {
+  flex: 1;
+  min-width: 140px;
+}
+.wbs-import .import-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  border: 1px solid #d9e3d5;
+  border-radius: 10px;
+  padding: 14px;
+}
+.wbs-import .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.wbs-import input,
+.wbs-import select {
+  max-width: 100%;
+  min-width: 0;
+}
+.wbs-import .import-preview {
+  display: grid;
+  gap: 12px;
+}
+.wbs-import .import-table-scroll {
+  overflow: auto;
+  max-height: 360px;
+  border: 1px solid #d9e3d5;
+}
+.wbs-import table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+  font-size: 13px;
+}
+.wbs-import th,
+.wbs-import td {
+  padding: 9px;
+  border-bottom: 1px solid #d9e3d5;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.wbs-import th {
+  position: sticky;
+  top: 0;
+  background: #eff5eb;
+}
+.wbs-import ul {
+  max-height: 180px;
+  overflow: auto;
+  padding-left: 24px;
+}
+.wbs-import .checkbox-label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.wbs-import .checkbox-label input {
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  flex: 0 0 18px;
+}
+.wbs-import summary {
+  cursor: pointer;
+  padding: 8px 0;
+}
+/* Seven preview columns fit on desktop; narrow screens keep the table's own horizontal scroll. */
+.dialog.wbs-import-dialog {
+  width: 1120px;
+}
+.wbs-import .import-date {
+  white-space: nowrap;
+  overflow-wrap: normal;
+}

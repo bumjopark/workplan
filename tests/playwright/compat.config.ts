@@ -1,0 +1,56 @@
+import { defineConfig } from '@playwright/test';
+import { desktop, localServer } from './shared';
+
+const { origin, webServer } = localServer(8110);
+export default defineConfig({
+  testDir: '../../e2e',
+  testMatch: [
+    'selfhost.spec.ts',
+    'task-hierarchy.spec.ts',
+    'wbs-editing-and-milestones.spec.ts',
+    'monthly-workload.spec.ts',
+    'baselines.spec.ts',
+    'wbs-import.spec.ts',
+    'timeline-scales.spec.ts',
+    'legacy-documents.spec.ts',
+    'demo-workload-views.spec.ts',
+    'inline-recovery.spec.ts',
+    'search-input.spec.ts',
+    'demo.spec.ts',
+    'effort-stepping.spec.ts',
+    'onboarding-and-view-state.spec.ts',
+    'calendar-timezones.spec.ts',
+    'tour-resilience.spec.ts',
+    'tutorial-emphasis.spec.ts',
+    'product-tour.spec.ts',
+    'planning-ux.spec.ts',
+    'excel-demo.spec.ts',
+    'schedule-date-regressions.spec.ts',
+    'workspace-editors.spec.ts',
+    'reorder.spec.ts',
+    'demo-person-drag.spec.ts',
+    'core-forms.spec.ts',
+    'tutorial-mouse.spec.ts',
+    'tutorial-navigation.spec.ts',
+    'polling.spec.ts',
+    'webkit-touch.spec.ts',
+  ],
+  // CDP touch injection is Chromium-only. Mouse paths and native WebKit taps are separate checks.
+  grepInvert: /모바일 터치로 튜토리얼 업무|터치 손잡이로/,
+  outputDir: '../../test-results/compatibility',
+  workers: 1,
+  retries: 0,
+  timeout: 60000,
+  use: {
+    baseURL: origin,
+    extraHTTPHeaders: { Origin: origin },
+    ...desktop,
+    screenshot: 'only-on-failure',
+    trace: 'retain-on-failure',
+  },
+  projects: [
+    { name: 'firefox', use: { browserName: 'firefox' } },
+    { name: 'webkit', use: { browserName: 'webkit' } },
+  ],
+  webServer,
+});

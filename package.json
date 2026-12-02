@@ -1,0 +1,58 @@
+{
+  "name": "moa-team-planner",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm run typecheck && vite build",
+    "test": ".venv/bin/python -m unittest discover -s tests -v",
+    "test:e2e": "playwright test",
+    "test:core": "playwright test --config tests/playwright/core.config.ts",
+    "test:release": "npm run build && npm test && npm run test:schedule && npm run test:e2e",
+    "test:schedule": "playwright test --config tests/playwright/schedule.config.ts",
+    "typecheck": "tsc --noEmit && tsc -p tests/tsconfig.tests.json",
+    "test:compat": "playwright test --config tests/playwright/compat.config.ts",
+    "test:cross": "playwright test --config tests/playwright/cross.config.ts",
+    "format": "prettier --write . && .venv/bin/ruff format .",
+    "format:check": "prettier --check . && .venv/bin/ruff format --check . && .venv/bin/ruff check .",
+    "start": ".venv/bin/python -m server.run"
+  },
+  "license": "MIT",
+  "description": "Moa (모아) is a self-hosted team planner with a Korean UI for Gantt schedules, work breakdown structures, team capacity, and monthly effort.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bumjopark/workplan.git"
+  },
+  "homepage": "https://moa.coco-ai.shop/demo",
+  "prettier": {
+    "printWidth": 120,
+    "singleQuote": true,
+    "arrowParens": "avoid"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-kr": "^5.3.0",
+    "exceljs": "4.4.0",
+    "lucide-react": "^1.43.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "jszip": "3.10.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.20.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "prettier": "3.9.9",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "11.1.1"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "minimumPasswordLength": 8,
+  "maximumPasswordLength": 128
+}

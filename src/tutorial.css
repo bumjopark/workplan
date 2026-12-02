@@ -1,0 +1,490 @@
+.reorder-handle {
+  border: 0;
+  background: transparent;
+  color: #9aa899;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 30px;
+  padding: 0;
+  cursor: grab;
+  touch-action: none;
+  border-radius: 4px;
+}
+.reorder-handle:hover,
+.reorder-handle:focus-visible {
+  background: #e3eede;
+  color: #49633e;
+}
+.reorder-handle:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.reorder-handle[aria-pressed='true'] {
+  cursor: grabbing;
+  background: #e3eede;
+}
+.group-label {
+  display: flex;
+  align-items: center;
+}
+.group-label .group-toggle {
+  flex: 1;
+  min-width: 0;
+}
+.reorder-source > .sticky-info,
+.reorder-source > .group-row > .group-label {
+  background: #eaf2e4 !important;
+}
+.task-row.reorder-before > .task-info,
+.task-group.reorder-before > .group-row > .group-label {
+  box-shadow: inset 0 3px #62934f;
+}
+.task-row.reorder-after > .task-info {
+  box-shadow: inset 0 -3px #62934f;
+}
+.task-group.reorder-after > .group-row > .group-label {
+  box-shadow: inset 0 -3px #62934f;
+}
+.is-reordering {
+  user-select: none;
+  cursor: grabbing;
+}
+.is-reordering .task-info {
+  cursor: grabbing;
+}
+.is-reordering .task-info button:not(.reorder-handle),
+.is-reordering .task-bar,
+.is-reordering .group-toggle,
+.is-reordering .group-add {
+  pointer-events: none;
+}
+.reorder-instruction {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 155;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #afc5a4;
+  box-shadow: 0 6px 25px #25412426;
+  padding: 10px 14px;
+  border-radius: 9px;
+  max-width: calc(100vw - 24px);
+  font-size: 12px;
+  color: #426137;
+}
+.reorder-instruction span {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.reorder-instruction small {
+  font-size: 10px;
+  color: #73856a;
+}
+
+.demo-tutorial-bar {
+  position: relative;
+  z-index: 151;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #edf4e9;
+  border-bottom: 1px solid #d7e3d0;
+  padding: 6px 16px;
+  color: #3b5d38;
+  flex-shrink: 0;
+  font-size: 12px;
+  min-height: 44px;
+}
+.demo-tutorial-bar > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.demo-tutorial-bar > button:last-child {
+  margin-left: auto;
+}
+.demo-tutorial-bar button,
+.demo-tutorial-bar select {
+  border: 1px solid #c6d7bd;
+  border-radius: 7px;
+  background: #fff;
+  color: #355a41;
+  padding: 7px 9px;
+  font: inherit;
+  cursor: pointer;
+  min-width: 0;
+  touch-action: manipulation;
+}
+.demo-tutorial-bar button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.demo-tutorial-bar button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.demo-tutorial-bar[data-active='false'] {
+  z-index: 1;
+}
+.tutorial-navigation {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+.tutorial-navigation button {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+}
+.tutorial-navigation .tutorial-next-ready {
+  background: #34765a;
+  color: white;
+  border-color: #34765a;
+}
+.tutorial-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  pointer-events: none;
+}
+.tutorial-focus {
+  fill: none;
+  stroke: #7752b8;
+  stroke-width: 2;
+}
+.tutorial-halo {
+  fill: none;
+  stroke: #9974d5;
+  stroke-width: 9;
+  opacity: 0.2;
+  animation: tutorial-glow 1.4s ease-in-out 2;
+}
+.tutorial-layer[data-interacted='true'] .tutorial-halo {
+  animation: none;
+}
+.tutorial-pointer {
+  stroke: #7752b8;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+}
+.tutorial-gesture {
+  color: #67409f;
+  animation: tutorial-drag 1.5s ease-in-out 2 both;
+}
+.tutorial-gesture svg {
+  fill: #fff;
+  stroke-width: 1.8;
+}
+.tutorial-gesture-touch {
+  fill: #eee5fc;
+  stroke: #7752b8;
+  stroke-width: 1.5;
+}
+@keyframes tutorial-glow {
+  50% {
+    opacity: 0.38;
+    stroke-width: 13;
+  }
+}
+@keyframes tutorial-drag {
+  0%,
+  12% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+  75% {
+    opacity: 1;
+    transform: translate(var(--gesture-x), var(--gesture-y));
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--gesture-x), var(--gesture-y));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tutorial-halo {
+    animation: none;
+  }
+  .tutorial-gesture {
+    display: none;
+    animation: none;
+  }
+}
+.tutorial-card {
+  z-index: 151;
+  background: #fff;
+  color: #26372b;
+  padding: 16px;
+  border: 1px solid #c5b2e3;
+  box-shadow: 0 6px 28px #182e2526;
+  flex-shrink: 0;
+  overflow: auto;
+}
+.tutorial-card[data-placement='floating'] {
+  position: fixed;
+  border-radius: 13px;
+  min-height: 230px;
+  max-height: calc(100dvh - 130px);
+}
+.tutorial-card[data-placement='docked'] {
+  position: relative;
+  order: 10;
+  border-width: 2px 0 0;
+  max-height: 220px;
+}
+.tutorial-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.tutorial-card-heading small {
+  font-size: 11px;
+  color: #705096;
+  font-weight: 650;
+}
+.tutorial-card-heading button {
+  font-size: 11px;
+  flex-shrink: 0;
+  padding: 3px;
+}
+.tutorial-card h2 {
+  font-size: 17px;
+  line-height: 1.4;
+  margin: 0 0 8px;
+  letter-spacing: -0.4px;
+}
+.tutorial-card p {
+  font-size: 12px;
+  line-height: 1.65;
+  margin: 0;
+  word-break: keep-all;
+}
+.tutorial-result {
+  margin-top: 8px;
+  color: #5a705b;
+  font-size: 11px;
+}
+.tutorial-result summary {
+  cursor: pointer;
+  padding: 3px 0;
+}
+.tutorial-feedback {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 12px;
+}
+.tutorial-feedback .button {
+  touch-action: manipulation;
+  font-size: 12px;
+}
+.tutorial-complete {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #34765a;
+}
+.tutorial-notice {
+  flex-basis: 100%;
+  color: #914c2b;
+  line-height: 1.6;
+}
+.tutorial-card .tutorial-course-note {
+  font-size: 11px;
+  color: #5a705b;
+}
+.tutorial-chooser {
+  padding: 18px;
+  overflow: auto;
+  font-size: 13px;
+  background: #f3f8ef;
+  border-bottom: 1px solid #cbdcc2;
+}
+.tutorial-chooser > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.tutorial-chooser .button {
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 330px;
+  white-space: normal;
+  text-align: left;
+}
+.tutorial-chooser .button > span {
+  font-weight: 400;
+  line-height: 1.6;
+}
+.planner-shell:has(.tutorial-card) .modal-backdrop {
+  padding: var(--tutorial-toolbar-bottom, 12px) 12px calc(var(--tutorial-dock-height, 0px) + 12px);
+}
+.planner-shell:has(.tutorial-card) .modal-backdrop .dialog {
+  max-height: calc(100dvh - var(--tutorial-toolbar-bottom, 12px) - var(--tutorial-dock-height, 0px) - 24px);
+}
+.planner-shell:has(.tutorial-card) .person-adjust-guide,
+.planner-shell:has(.tutorial-card) .drag-instruction,
+.planner-shell:has(.tutorial-card) .reorder-instruction {
+  bottom: calc(var(--tutorial-dock-height, 0px) + 38px);
+}
+.planner-shell:has(.tutorial-card) .person-adjust-guide:not([data-phase='review']) {
+  display: none;
+}
+@media (max-width: 640px) {
+  .demo-tutorial-bar {
+    padding: 5px 7px;
+    gap: 5px;
+    font-size: 10px;
+    flex-wrap: wrap;
+  }
+  .demo-tutorial-bar > span > svg {
+    display: none;
+  }
+  .demo-tutorial-bar button,
+  .demo-tutorial-bar select {
+    padding: 6px;
+    font-size: 10px;
+  }
+  .demo-tutorial-bar select {
+    max-width: 114px;
+  }
+  .tutorial-navigation {
+    gap: 4px;
+  }
+  .tutorial-navigation button {
+    width: 30px;
+    height: 32px;
+    padding: 0;
+  }
+  .tutorial-card {
+    padding: 10px 12px;
+  }
+  .tutorial-card[data-placement='docked'] {
+    max-height: 28dvh;
+  }
+  .tutorial-card h2 {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  .tutorial-card p {
+    font-size: 11px;
+  }
+  .tutorial-card-heading {
+    margin-bottom: 5px;
+  }
+  .tutorial-feedback {
+    margin-top: 7px;
+    gap: 7px;
+  }
+  .tutorial-feedback .button {
+    min-height: 30px;
+    font-size: 11px;
+    padding: 5px 8px;
+  }
+  .tutorial-result {
+    margin-top: 4px;
+  }
+  .tutorial-card .tutorial-course-note {
+    display: none;
+  }
+  .reorder-handle {
+    width: 18px;
+    flex-basis: 18px;
+  }
+}
+@media (max-height: 600px) {
+  .tutorial-card[data-placement='docked'] {
+    max-height: 105px;
+    padding: 7px 12px;
+  }
+  .planner-shell:has(.modal-backdrop) .tutorial-card .tutorial-copy p,
+  .planner-shell:has(.modal-backdrop) .tutorial-result {
+    display: none;
+  }
+  .tutorial-card-heading {
+    margin-bottom: 3px;
+  }
+  .tutorial-feedback {
+    margin-top: 5px;
+  }
+}
+@media (max-width: 640px) and (max-height: 740px) {
+  .planner-shell:has(.tutorial-card) .person-adjust-guide {
+    flex-wrap: nowrap;
+    padding: 7px;
+    gap: 5px;
+  }
+  .planner-shell:has(.tutorial-card) .person-adjust-guide > div {
+    flex: 1;
+    min-width: 0;
+  }
+  .planner-shell:has(.tutorial-card) .person-adjust-guide > svg,
+  .planner-shell:has(.tutorial-card) .person-adjust-guide small,
+  .planner-shell:has(.tutorial-card) .person-adjust-guide:not(.has-error) > div > span {
+    display: none;
+  }
+  .planner-shell:has(.tutorial-card) .person-adjust-guide strong {
+    font-size: 10px;
+  }
+  .planner-shell:has(.tutorial-card) .person-adjust-guide > .button {
+    font-size: 9px;
+    padding: 4px 5px;
+  }
+}
+/* A focused schedule lesson keeps the chart usable on short screens;
+   switching lessons stays available in the guide's course selector. */
+.planner-shell:has(.tutorial-card[data-course='schedule']) .project-tabs {
+  display: none;
+}
+@media (max-width: 640px) and (max-height: 740px) {
+  .tutorial-card[data-placement='docked'] {
+    max-height: 150px;
+  }
+  .tutorial-card-heading {
+    margin-bottom: 3px;
+  }
+  .tutorial-card h2 {
+    margin-bottom: 3px;
+  }
+  .tutorial-card .tutorial-result {
+    margin-top: 2px;
+  }
+}
+@media (max-height: 600px) {
+  .tutorial-card[data-collapsed='true'] .tutorial-copy,
+  .tutorial-card[data-collapsed='true'] .tutorial-feedback {
+    display: none;
+  }
+  .tutorial-card[data-collapsed='true'] .tutorial-card-heading {
+    margin: 0;
+  }
+  .planner-shell:has(.tutorial-card) .modal-backdrop .dialog-heading {
+    padding: 10px 14px;
+  }
+}
+@media (max-width: 640px) and (max-height: 740px) {
+  .planner-shell:has(.tutorial-card[data-course='schedule']) .planner-header .workspace-control {
+    display: none;
+  }
+}

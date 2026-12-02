@@ -1,0 +1,62 @@
+.periods {
+  display: flex;
+  height: 42px;
+  background: #f8faf5;
+}
+.periods > div {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-right: 1px solid #dde6d1;
+  font-size: 11px;
+  color: #536449;
+  white-space: nowrap;
+}
+.periods span {
+  overflow: hidden;
+}
+.coarse-scale .months > div {
+  overflow: hidden;
+}
+.planner-shell .coarse-scale .task-bar {
+  padding: 0;
+  border: 0;
+  min-width: 2px;
+  cursor: pointer;
+  touch-action: auto;
+}
+.coarse-scale .summary-bar {
+  cursor: pointer;
+  pointer-events: auto;
+}
+.coarse-scale .summary-bar::before,
+.coarse-scale .summary-bar::after {
+  max-width: 100%;
+}
+.coarse-scale .summary-bar:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.coarse-scale .milestone-marker {
+  cursor: pointer;
+  touch-action: auto;
+}
+.scale-hint {
+  font-size: 11px;
+  color: #52664f;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+@media (width <= 760px) {
+  .planner-toolbar .toolbar-left:has(.scale-hint) {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 30px;
+  }
+  .scale-hint {
+    flex-basis: 100%;
+    order: 1;
+  }
+}

@@ -1,0 +1,214 @@
+.wbs-panel {
+  padding: 24px;
+}
+.wbs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.wbs-scroll {
+  overflow: auto;
+  border: 1px solid #e3e9dd;
+  border-radius: 8px;
+  background: #fff;
+}
+.wbs-table {
+  width: 100%;
+  min-width: 1320px;
+  border-collapse: collapse;
+  font-size: 13px;
+  color: #243c32;
+}
+.wbs-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 9px 8px;
+  border-bottom: 1px solid #dfe7d8;
+  background: #f3f7ef;
+  color: #4f6550;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+.wbs-table td {
+  padding: 4px 8px;
+  border-bottom: 1px solid #edf0e7;
+  vertical-align: middle;
+}
+.wbs-table td:first-child,
+.wbs-table th:first-child {
+  width: 64px;
+  color: #6b7a6c;
+  font-variant-numeric: tabular-nums;
+}
+.wbs-title-cell {
+  min-width: 240px;
+}
+.wbs-table td[data-col='status'] {
+  min-width: 64px;
+}
+.wbs-table td[data-col='start'],
+.wbs-table td[data-col='end'] {
+  min-width: 100px;
+  font-variant-numeric: tabular-nums;
+}
+.wbs-table td[data-col='days'],
+.wbs-table td[data-col='progress'] {
+  min-width: 56px;
+  font-variant-numeric: tabular-nums;
+}
+/* Short values never wrap inside a word; text columns wrap instead. */
+.wbs-table td:is([data-col='status'], [data-col='start'], [data-col='end'], [data-col='days'], [data-col='progress']),
+.wbs-table
+  td:is([data-col='status'], [data-col='start'], [data-col='end'], [data-col='days'], [data-col='progress'])
+  .inline-cell {
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+.wbs-table td[data-col='people'] {
+  min-width: 130px;
+  max-width: 200px;
+}
+.wbs-table td[data-col='people'] .inline-cell {
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
+.wbs-definition {
+  min-width: 170px;
+  max-width: 260px;
+}
+.wbs-category-row td {
+  background: #f8faf6;
+  font-weight: 600;
+}
+.wbs-category {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.wbs-summary .wbs-text {
+  font-weight: 600;
+}
+.wbs-title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.wbs-title .inline-cell,
+.wbs-title .inline-cell-editor {
+  flex: 1;
+  text-align: left;
+}
+.wbs-toggle,
+.wbs-toggle-space {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #5d6a62;
+  cursor: pointer;
+}
+.wbs-row-tools {
+  display: inline-flex;
+  flex: none;
+  gap: 2px;
+  opacity: 0.55;
+}
+.wbs-row:hover .wbs-row-tools,
+.wbs-row-tools:focus-within {
+  opacity: 1;
+}
+.wbs-row-add[aria-disabled='true'] {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.wbs-milestone-icon {
+  flex: none;
+  fill: #28332f;
+  color: #28332f;
+}
+.wbs-table .inline-cell {
+  width: 100%;
+  padding: 4px 4px;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.wbs-definition .inline-cell {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.wbs-definition .inline-cell-editor textarea {
+  min-width: 220px;
+  resize: vertical;
+}
+.wbs-muted {
+  color: #9aa59c;
+}
+.wbs-status {
+  font-weight: 600;
+  color: #5d6a62;
+}
+.wbs-status.status-doing,
+.wbs-status-choices .status-doing[aria-pressed='true'] {
+  color: #2d6fc4;
+}
+.wbs-status.status-done,
+.wbs-status-choices .status-done[aria-pressed='true'] {
+  color: #2c7a50;
+}
+.wbs-status-choices {
+  display: inline-flex;
+  gap: 2px;
+}
+.wbs-status-choices button {
+  padding: 3px 7px;
+  border: 1px solid #d7dfd1;
+  border-radius: 4px;
+  background: #fff;
+  color: #4f6550;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.wbs-status-choices button[aria-pressed='true'] {
+  border-color: currentColor;
+  font-weight: 700;
+}
+.wbs-empty {
+  padding: 24px;
+  color: #66766b;
+}
+.legacy-documents {
+  margin-top: 28px;
+  border-top: 1px solid #e3e9dd;
+  padding-top: 16px;
+}
+.legacy-documents > summary {
+  cursor: pointer;
+  color: #4f6550;
+  font-weight: 600;
+}
+.legacy-documents > summary small {
+  margin-left: 8px;
+  color: #7b867e;
+  font-weight: 400;
+}
+.legacy-documents .documents-panel {
+  padding: 16px 0 0;
+}
+@media (width <= 700px) {
+  .wbs-panel {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,68 @@
+.inline-cell {
+  min-width: 0;
+  min-height: 26px;
+  padding: 0 2px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: text;
+}
+.inline-cell:hover:not(:disabled) {
+  background: #f2f6ee;
+}
+.inline-cell:focus-visible {
+  outline: 2px solid #53764b;
+  outline-offset: -2px;
+}
+.inline-cell:disabled {
+  cursor: default;
+}
+.inline-cell-editor {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+.inline-cell-editor input,
+.inline-cell-editor textarea {
+  position: relative;
+  z-index: 6;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 3px 5px;
+  border: 1px solid #53764b;
+  border-radius: 4px;
+  background: #fff;
+  color: #243c32;
+  font: inherit;
+  font-size: 12px;
+}
+.inline-cell-editor input[aria-invalid='true'],
+.inline-cell-editor textarea[aria-invalid='true'] {
+  border-color: #b42318;
+}
+.task-dates.inline-cell-editor input[type='date'] {
+  width: 132px;
+  margin-left: -14px;
+}
+.task-duration.inline-cell-editor input {
+  width: 56px;
+}
+.inline-cell-error {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 7;
+  width: max-content;
+  max-width: 260px;
+  padding: 5px 7px;
+  border: 1px solid #f1c3bd;
+  border-radius: 5px;
+  background: #fff;
+  color: #b42318;
+  font-size: 11px;
+  line-height: 1.4;
+  white-space: normal;
+  box-shadow: 0 4px 14px #1f2a2414;
+}

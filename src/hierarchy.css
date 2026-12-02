@@ -1,0 +1,236 @@
+.hierarchy-notice {
+  position: relative;
+  margin: 8px 0 4px;
+  border: 1px solid #78b1ac;
+  border-radius: 10px;
+  background: #ecfaf7;
+  color: #164e48;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.hierarchy-notice::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 24px;
+  width: 10px;
+  height: 10px;
+  background: inherit;
+  border-top: inherit;
+  border-left: inherit;
+  transform: rotate(45deg);
+}
+.hierarchy-warning {
+  border-color: #d69c44;
+  background: #fff7e7;
+  color: #774812;
+}
+.hierarchy-floating {
+  position: fixed;
+  z-index: 350;
+  pointer-events: none;
+  width: min(340px, calc(100vw - 24px));
+  margin: 0;
+  transform: translateY(-100%);
+  box-shadow: 0 5px 20px #163e4820;
+}
+.hierarchy-floating::before {
+  top: auto;
+  bottom: -6px;
+  transform: rotate(225deg);
+}
+.hierarchy-below {
+  transform: none;
+}
+.hierarchy-below::before {
+  top: -6px;
+  bottom: auto;
+  transform: rotate(45deg);
+}
+.reorder-inside .task-info {
+  outline: 2px solid #398980;
+  outline-offset: -2px;
+  background: #ecfaf7;
+}
+.reorder-outside .task-info {
+  border-bottom: 3px solid #398980;
+}
+.task-tree-toggle {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  display: grid;
+  place-items: center;
+}
+.task-wbs-number {
+  flex-shrink: 0;
+  color: #66756e;
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  margin-right: 5px;
+}
+.task-title-line {
+  display: flex;
+  align-items: baseline;
+  min-width: 0;
+}
+.task-summary .task-title {
+  font-weight: 700;
+}
+.task-summary .task-progress {
+  cursor: default;
+  opacity: 1;
+}
+.summary-bar {
+  position: absolute;
+  top: 22px;
+  height: 7px;
+  background: #28332f;
+  border-radius: 2px 2px 0 0;
+  pointer-events: none;
+}
+.summary-bar::before,
+.summary-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 3px;
+  height: 15px;
+  background: #28332f;
+}
+.summary-bar::before {
+  left: 0;
+}
+.summary-bar::after {
+  right: 0;
+}
+.task-child-add {
+  flex-shrink: 0;
+}
+.task-child-add[aria-disabled='true'] {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.task-status-dot {
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  margin-right: 4px;
+  border-radius: 50%;
+  border: 1.5px solid #7b867e;
+  background: transparent;
+}
+.task-status-dot.status-doing {
+  border-color: #2d6fc4;
+  background: #2d6fc4;
+}
+.task-status-dot.status-done {
+  border-color: #2c7a50;
+  background: #2c7a50;
+}
+.milestone-marker {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #28332f;
+  cursor: grab;
+  transform: translate(-50%, -50%);
+  touch-action: none;
+}
+.milestone-marker svg {
+  fill: currentColor;
+}
+.milestone-marker.is-off-day {
+  color: #b45309;
+}
+.milestone-marker.is-moving {
+  color: #2d6fc4;
+  cursor: grabbing;
+}
+.milestone-marker.is-invalid {
+  color: #b42318;
+  cursor: not-allowed;
+}
+.planner-shell.read-only .milestone-marker {
+  cursor: pointer;
+}
+.task-milestone-status {
+  font-size: 12px;
+  font-weight: 600;
+  color: #5d6a62;
+}
+.task-milestone-status.status-doing {
+  color: #2d6fc4;
+}
+.task-milestone-status.status-done {
+  color: #2c7a50;
+}
+.milestone-warning {
+  display: inline-flex;
+  margin-left: 4px;
+  color: #b45309;
+}
+.status-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 10px;
+}
+.status-legend-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+.person-legend[hidden] {
+  display: none;
+}
+.task-milestone-field {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+}
+.task-milestone-field .checkbox-label {
+  display: flex !important;
+  align-items: center;
+  gap: 8px !important;
+  margin-top: 22px;
+  color: #344039;
+  font-size: 12px !important;
+  cursor: pointer;
+}
+.task-milestone-field .checkbox-label input {
+  flex: none;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: #53764b;
+}
+.task-status-output {
+  display: block;
+  padding: 9px 0;
+  color: #344039;
+  font-size: 13px;
+}
+.field-hint {
+  color: #687568;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.field-error {
+  color: #b42318;
+  font-size: 12px;
+  line-height: 1.45;
+}

@@ -1,0 +1,2124 @@
+{
+  "fixtures": [
+    {
+      "id": "demo-2026-10-12",
+      "board": {
+        "name": "새로운 서비스 출시 · 나만의 체험",
+        "startDate": "2026-10-12",
+        "people": [
+          {
+            "id": "design",
+            "name": "디자인",
+            "color": "#D19B62"
+          },
+          {
+            "id": "frontend",
+            "name": "프론트엔드",
+            "color": "#5B8DEF"
+          },
+          {
+            "id": "backend",
+            "name": "백엔드",
+            "color": "#43A58F"
+          }
+        ],
+        "categories": [
+          {
+            "id": "plan",
+            "name": "기획"
+          },
+          {
+            "id": "build",
+            "name": "만들기"
+          },
+          {
+            "id": "launch",
+            "name": "출시"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "demo-0",
+            "title": "방향 정리",
+            "categoryId": "plan",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 100,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-1",
+            "title": "사용자 흐름 설계",
+            "categoryId": "plan",
+            "assigneeIds": ["design"],
+            "duration": 3,
+            "progress": 60,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-2",
+            "title": "화면 디자인",
+            "categoryId": "build",
+            "assigneeIds": ["design"],
+            "duration": 5,
+            "progress": 30,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-3",
+            "title": "첫 화면 만들기",
+            "categoryId": "build",
+            "assigneeIds": ["frontend"],
+            "duration": 4,
+            "progress": 20,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-4",
+            "title": "로그인과 내 공간",
+            "categoryId": "build",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 5,
+            "progress": 0,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-5",
+            "title": "공유 링크 연결",
+            "categoryId": "build",
+            "assigneeIds": ["backend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-6",
+            "title": "모바일 사용성 점검",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-7",
+            "title": "함께 써 보고 개선하기",
+            "categoryId": "launch",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 4,
+            "progress": 0,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-8",
+            "title": "출시 준비",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 0,
+            "earliestStart": "2026-10-12",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          }
+        ],
+        "leaves": [],
+        "holidays": [
+          {
+            "date": "2026-01-01",
+            "name": "신정"
+          },
+          {
+            "date": "2026-02-16",
+            "name": "설날 연휴"
+          },
+          {
+            "date": "2026-02-17",
+            "name": "설날"
+          },
+          {
+            "date": "2026-02-18",
+            "name": "설날 연휴"
+          },
+          {
+            "date": "2026-03-01",
+            "name": "삼일절"
+          },
+          {
+            "date": "2026-03-02",
+            "name": "삼일절 대체공휴일"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "노동절"
+          },
+          {
+            "date": "2026-05-05",
+            "name": "어린이날"
+          },
+          {
+            "date": "2026-05-24",
+            "name": "부처님오신날"
+          },
+          {
+            "date": "2026-05-25",
+            "name": "부처님오신날 대체공휴일"
+          },
+          {
+            "date": "2026-06-03",
+            "name": "제9회 전국동시지방선거"
+          },
+          {
+            "date": "2026-06-06",
+            "name": "현충일"
+          },
+          {
+            "date": "2026-07-17",
+            "name": "제헌절"
+          },
+          {
+            "date": "2026-08-15",
+            "name": "광복절"
+          },
+          {
+            "date": "2026-08-17",
+            "name": "광복절 대체공휴일"
+          },
+          {
+            "date": "2026-09-24",
+            "name": "추석 연휴"
+          },
+          {
+            "date": "2026-09-25",
+            "name": "추석"
+          },
+          {
+            "date": "2026-09-26",
+            "name": "추석 연휴"
+          },
+          {
+            "date": "2026-10-03",
+            "name": "개천절"
+          },
+          {
+            "date": "2026-10-05",
+            "name": "개천절 대체공휴일"
+          },
+          {
+            "date": "2026-10-09",
+            "name": "한글날"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "성탄절"
+          },
+          {
+            "date": "2027-01-01",
+            "name": "신정"
+          },
+          {
+            "date": "2027-02-06",
+            "name": "설날 연휴"
+          },
+          {
+            "date": "2027-02-07",
+            "name": "설날"
+          },
+          {
+            "date": "2027-02-08",
+            "name": "설날 연휴"
+          },
+          {
+            "date": "2027-02-09",
+            "name": "설날 대체공휴일"
+          },
+          {
+            "date": "2027-03-01",
+            "name": "삼일절"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "노동절"
+          },
+          {
+            "date": "2027-05-03",
+            "name": "노동절 대체공휴일"
+          },
+          {
+            "date": "2027-05-05",
+            "name": "어린이날"
+          },
+          {
+            "date": "2027-05-13",
+            "name": "부처님오신날"
+          },
+          {
+            "date": "2027-06-06",
+            "name": "현충일"
+          },
+          {
+            "date": "2027-07-17",
+            "name": "제헌절"
+          },
+          {
+            "date": "2027-07-19",
+            "name": "제헌절 대체공휴일"
+          },
+          {
+            "date": "2027-08-15",
+            "name": "광복절"
+          },
+          {
+            "date": "2027-08-16",
+            "name": "광복절 대체공휴일"
+          },
+          {
+            "date": "2027-09-14",
+            "name": "추석 연휴"
+          },
+          {
+            "date": "2027-09-15",
+            "name": "추석"
+          },
+          {
+            "date": "2027-09-16",
+            "name": "추석 연휴"
+          },
+          {
+            "date": "2027-10-03",
+            "name": "개천절"
+          },
+          {
+            "date": "2027-10-04",
+            "name": "개천절 대체공휴일"
+          },
+          {
+            "date": "2027-10-09",
+            "name": "한글날"
+          },
+          {
+            "date": "2027-10-11",
+            "name": "한글날 대체공휴일"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "성탄절"
+          },
+          {
+            "date": "2027-12-27",
+            "name": "성탄절 대체공휴일"
+          }
+        ],
+        "isExample": true
+      },
+      "schedule": {
+        "demo-0": {
+          "start": "2026-10-12",
+          "end": "2026-10-13",
+          "dates": ["2026-10-12", "2026-10-13"]
+        },
+        "demo-1": {
+          "start": "2026-10-14",
+          "end": "2026-10-16",
+          "dates": ["2026-10-14", "2026-10-15", "2026-10-16"]
+        },
+        "demo-2": {
+          "start": "2026-10-19",
+          "end": "2026-10-23",
+          "dates": ["2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23"]
+        },
+        "demo-3": {
+          "start": "2026-10-14",
+          "end": "2026-10-19",
+          "dates": ["2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19"]
+        },
+        "demo-4": {
+          "start": "2026-10-20",
+          "end": "2026-10-26",
+          "dates": ["2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26"]
+        },
+        "demo-5": {
+          "start": "2026-10-27",
+          "end": "2026-10-29",
+          "dates": ["2026-10-27", "2026-10-28", "2026-10-29"]
+        },
+        "demo-6": {
+          "start": "2026-10-27",
+          "end": "2026-10-29",
+          "dates": ["2026-10-27", "2026-10-28", "2026-10-29"]
+        },
+        "demo-7": {
+          "start": "2026-10-30",
+          "end": "2026-11-04",
+          "dates": ["2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04"]
+        },
+        "demo-8": {
+          "start": "2026-11-05",
+          "end": "2026-11-06",
+          "dates": ["2026-11-05", "2026-11-06"]
+        }
+      }
+    },
+    {
+      "id": "fresh",
+      "board": {
+        "name": "새로운 서비스 출시 · 나만의 체험",
+        "startDate": "2026-09-14",
+        "people": [
+          {
+            "id": "design",
+            "name": "디자인",
+            "color": "#D19B62"
+          },
+          {
+            "id": "frontend",
+            "name": "프론트엔드",
+            "color": "#5B8DEF"
+          },
+          {
+            "id": "backend",
+            "name": "백엔드",
+            "color": "#43A58F"
+          }
+        ],
+        "categories": [
+          {
+            "id": "plan",
+            "name": "기획"
+          },
+          {
+            "id": "build",
+            "name": "만들기"
+          },
+          {
+            "id": "launch",
+            "name": "출시"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "demo-0",
+            "title": "방향 정리",
+            "categoryId": "plan",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 100,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-1",
+            "title": "사용자 흐름 설계",
+            "categoryId": "plan",
+            "assigneeIds": ["design"],
+            "duration": 3,
+            "progress": 60,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-2",
+            "title": "화면 디자인",
+            "categoryId": "build",
+            "assigneeIds": ["design"],
+            "duration": 5,
+            "progress": 30,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-3",
+            "title": "첫 화면 만들기",
+            "categoryId": "build",
+            "assigneeIds": ["frontend"],
+            "duration": 4,
+            "progress": 20,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-4",
+            "title": "로그인과 내 공간",
+            "categoryId": "build",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 5,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-5",
+            "title": "공유 링크 연결",
+            "categoryId": "build",
+            "assigneeIds": ["backend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-6",
+            "title": "모바일 사용성 점검",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-7",
+            "title": "함께 써 보고 개선하기",
+            "categoryId": "launch",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 4,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-8",
+            "title": "출시 준비",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          }
+        ],
+        "leaves": [],
+        "holidays": [],
+        "isExample": true
+      },
+      "schedule": {
+        "demo-0": {
+          "start": "2026-09-14",
+          "end": "2026-09-15",
+          "dates": ["2026-09-14", "2026-09-15"]
+        },
+        "demo-1": {
+          "start": "2026-09-16",
+          "end": "2026-09-18",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18"]
+        },
+        "demo-2": {
+          "start": "2026-09-21",
+          "end": "2026-09-25",
+          "dates": ["2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25"]
+        },
+        "demo-3": {
+          "start": "2026-09-16",
+          "end": "2026-09-21",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21"]
+        },
+        "demo-4": {
+          "start": "2026-09-22",
+          "end": "2026-09-28",
+          "dates": ["2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28"]
+        },
+        "demo-5": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"]
+        },
+        "demo-6": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"]
+        },
+        "demo-7": {
+          "start": "2026-10-02",
+          "end": "2026-10-07",
+          "dates": ["2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07"]
+        },
+        "demo-8": {
+          "start": "2026-10-08",
+          "end": "2026-10-09",
+          "dates": ["2026-10-08", "2026-10-09"]
+        }
+      }
+    },
+    {
+      "id": "partial",
+      "board": {
+        "name": "새로운 서비스 출시 · 나만의 체험",
+        "startDate": "2026-09-14",
+        "people": [
+          {
+            "id": "design",
+            "name": "디자인",
+            "color": "#D19B62"
+          },
+          {
+            "id": "frontend",
+            "name": "프론트엔드",
+            "color": "#5B8DEF"
+          },
+          {
+            "id": "backend",
+            "name": "백엔드",
+            "color": "#43A58F"
+          }
+        ],
+        "categories": [
+          {
+            "id": "plan",
+            "name": "기획"
+          },
+          {
+            "id": "build",
+            "name": "만들기"
+          },
+          {
+            "id": "launch",
+            "name": "출시"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "demo-0",
+            "title": "방향 정리",
+            "categoryId": "plan",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 3,
+            "progress": 100,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "participation": [
+              {
+                "personId": "backend",
+                "startDay": 3,
+                "days": 1
+              }
+            ]
+          },
+          {
+            "id": "demo-1",
+            "title": "사용자 흐름 설계",
+            "categoryId": "plan",
+            "assigneeIds": ["design"],
+            "duration": 3,
+            "progress": 60,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-2",
+            "title": "화면 디자인",
+            "categoryId": "build",
+            "assigneeIds": ["design"],
+            "duration": 5,
+            "progress": 30,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-3",
+            "title": "첫 화면 만들기",
+            "categoryId": "build",
+            "assigneeIds": ["frontend"],
+            "duration": 4,
+            "progress": 20,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-4",
+            "title": "로그인과 내 공간",
+            "categoryId": "build",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 5,
+            "progress": 0,
+            "earliestStart": "2026-10-05",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-5",
+            "title": "공유 링크 연결",
+            "categoryId": "build",
+            "assigneeIds": ["backend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-6",
+            "title": "모바일 사용성 점검",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-7",
+            "title": "함께 써 보고 개선하기",
+            "categoryId": "launch",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 4,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-8",
+            "title": "출시 준비",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          }
+        ],
+        "leaves": [
+          {
+            "id": "leave",
+            "personId": "frontend",
+            "start": "2026-09-22",
+            "end": "2026-09-22",
+            "label": "휴가"
+          }
+        ],
+        "holidays": [
+          {
+            "date": "2026-09-18",
+            "name": "공통 휴일"
+          }
+        ],
+        "isExample": true
+      },
+      "schedule": {
+        "demo-0": {
+          "start": "2026-09-14",
+          "end": "2026-09-16",
+          "dates": ["2026-09-14", "2026-09-15", "2026-09-16"],
+          "personDates": {
+            "design": ["2026-09-14", "2026-09-15", "2026-09-16"],
+            "frontend": ["2026-09-14", "2026-09-15", "2026-09-16"],
+            "backend": ["2026-09-16"]
+          }
+        },
+        "demo-1": {
+          "start": "2026-09-17",
+          "end": "2026-09-22",
+          "dates": ["2026-09-17", "2026-09-21", "2026-09-22"]
+        },
+        "demo-2": {
+          "start": "2026-09-23",
+          "end": "2026-09-29",
+          "dates": ["2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29"]
+        },
+        "demo-3": {
+          "start": "2026-09-17",
+          "end": "2026-09-24",
+          "dates": ["2026-09-17", "2026-09-21", "2026-09-23", "2026-09-24"]
+        },
+        "demo-4": {
+          "start": "2026-10-05",
+          "end": "2026-10-09",
+          "dates": ["2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09"]
+        },
+        "demo-5": {
+          "start": "2026-10-12",
+          "end": "2026-10-14",
+          "dates": ["2026-10-12", "2026-10-13", "2026-10-14"]
+        },
+        "demo-6": {
+          "start": "2026-10-12",
+          "end": "2026-10-14",
+          "dates": ["2026-10-12", "2026-10-13", "2026-10-14"]
+        },
+        "demo-7": {
+          "start": "2026-10-15",
+          "end": "2026-10-20",
+          "dates": ["2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20"]
+        },
+        "demo-8": {
+          "start": "2026-10-21",
+          "end": "2026-10-22",
+          "dates": ["2026-10-21", "2026-10-22"]
+        }
+      }
+    },
+    {
+      "id": "mixed",
+      "board": {
+        "name": "새로운 서비스 출시 · 나만의 체험",
+        "startDate": "2026-09-14",
+        "people": [
+          {
+            "id": "design",
+            "name": "디자인",
+            "color": "#D19B62"
+          },
+          {
+            "id": "frontend",
+            "name": "프론트엔드",
+            "color": "#5B8DEF"
+          },
+          {
+            "id": "backend",
+            "name": "백엔드",
+            "color": "#43A58F"
+          }
+        ],
+        "categories": [
+          {
+            "id": "plan",
+            "name": "기획"
+          },
+          {
+            "id": "build",
+            "name": "만들기"
+          },
+          {
+            "id": "launch",
+            "name": "출시"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "demo-0",
+            "title": "방향 정리",
+            "categoryId": "plan",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 100,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "allocations": [
+              {
+                "id": "alloc-0e57baa0-696d-4bf2-9304-a7dbf1bc59c2",
+                "assigneeIds": ["design"],
+                "duration": 2,
+                "earliestStart": "2026-09-14"
+              },
+              {
+                "id": "alloc-2ef82695-8541-4e09-b464-04eba81e2c9b",
+                "assigneeIds": ["frontend"],
+                "duration": 2,
+                "earliestStart": "2026-09-14"
+              },
+              {
+                "id": "alloc-e6f798d1-a3e9-4e4c-948f-5e141dc034b3",
+                "assigneeIds": ["backend"],
+                "duration": 2,
+                "earliestStart": "2026-09-14"
+              }
+            ]
+          },
+          {
+            "id": "demo-1",
+            "title": "사용자 흐름 설계",
+            "categoryId": "plan",
+            "assigneeIds": ["design"],
+            "duration": 3,
+            "progress": 60,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-2",
+            "title": "화면 디자인",
+            "categoryId": "build",
+            "assigneeIds": ["design"],
+            "duration": 5,
+            "progress": 30,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-3",
+            "title": "첫 화면 만들기",
+            "categoryId": "build",
+            "assigneeIds": ["frontend"],
+            "duration": 4,
+            "progress": 20,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-4",
+            "title": "로그인과 내 공간",
+            "categoryId": "build",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 5,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-5",
+            "title": "공유 링크 연결",
+            "categoryId": "build",
+            "assigneeIds": ["backend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-6",
+            "title": "모바일 사용성 점검",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "allocations": [
+              {
+                "id": "alloc-9d697f00-b365-458f-919c-9a8366e76226",
+                "assigneeIds": ["design"],
+                "duration": 3,
+                "earliestStart": "2026-09-29"
+              },
+              {
+                "id": "alloc-5a81815c-ab3b-4790-b80b-c9e74cb6bbd4",
+                "assigneeIds": ["frontend"],
+                "duration": 3,
+                "earliestStart": "2026-09-29"
+              }
+            ]
+          },
+          {
+            "id": "demo-7",
+            "title": "함께 써 보고 개선하기",
+            "categoryId": "launch",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 4,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-8",
+            "title": "출시 준비",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          }
+        ],
+        "leaves": [],
+        "holidays": [],
+        "isExample": true,
+        "plan": [
+          {
+            "taskId": "alloc-0e57baa0-696d-4bf2-9304-a7dbf1bc59c2",
+            "days": 2,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "alloc-2ef82695-8541-4e09-b464-04eba81e2c9b",
+            "days": 2,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "alloc-e6f798d1-a3e9-4e4c-948f-5e141dc034b3",
+            "days": 2,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "demo-1",
+            "days": 3,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "demo-2",
+            "days": 5,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "demo-3",
+            "days": 4,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "demo-4",
+            "days": 5,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "demo-5",
+            "days": 3,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "alloc-9d697f00-b365-458f-919c-9a8366e76226",
+            "days": 3,
+            "notBefore": "2026-09-29"
+          },
+          {
+            "taskId": "alloc-5a81815c-ab3b-4790-b80b-c9e74cb6bbd4",
+            "days": 3,
+            "notBefore": "2026-09-29"
+          },
+          {
+            "taskId": "demo-7",
+            "days": 4,
+            "notBefore": "2026-09-14"
+          },
+          {
+            "taskId": "demo-8",
+            "days": 2,
+            "notBefore": "2026-09-14"
+          }
+        ]
+      },
+      "schedule": {
+        "demo-0": {
+          "start": "2026-09-14",
+          "end": "2026-09-15",
+          "dates": ["2026-09-14", "2026-09-15"],
+          "personDates": {
+            "design": ["2026-09-14", "2026-09-15"],
+            "frontend": ["2026-09-14", "2026-09-15"],
+            "backend": ["2026-09-14", "2026-09-15"]
+          }
+        },
+        "demo-1": {
+          "start": "2026-09-16",
+          "end": "2026-09-18",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18"]
+        },
+        "demo-2": {
+          "start": "2026-09-21",
+          "end": "2026-09-25",
+          "dates": ["2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25"]
+        },
+        "demo-3": {
+          "start": "2026-09-16",
+          "end": "2026-09-21",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21"]
+        },
+        "demo-4": {
+          "start": "2026-09-22",
+          "end": "2026-09-28",
+          "dates": ["2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28"]
+        },
+        "demo-5": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"]
+        },
+        "demo-6": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"],
+          "personDates": {
+            "design": ["2026-09-29", "2026-09-30", "2026-10-01"],
+            "frontend": ["2026-09-29", "2026-09-30", "2026-10-01"]
+          }
+        },
+        "demo-7": {
+          "start": "2026-10-02",
+          "end": "2026-10-07",
+          "dates": ["2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07"]
+        },
+        "demo-8": {
+          "start": "2026-10-08",
+          "end": "2026-10-09",
+          "dates": ["2026-10-08", "2026-10-09"]
+        }
+      }
+    },
+    {
+      "id": "overlap",
+      "board": {
+        "name": "새로운 서비스 출시 · 나만의 체험",
+        "startDate": "2026-09-14",
+        "people": [
+          {
+            "id": "design",
+            "name": "디자인",
+            "color": "#D19B62"
+          },
+          {
+            "id": "frontend",
+            "name": "프론트엔드",
+            "color": "#5B8DEF"
+          },
+          {
+            "id": "backend",
+            "name": "백엔드",
+            "color": "#43A58F"
+          }
+        ],
+        "categories": [
+          {
+            "id": "plan",
+            "name": "기획"
+          },
+          {
+            "id": "build",
+            "name": "만들기"
+          },
+          {
+            "id": "launch",
+            "name": "출시"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "demo-0",
+            "title": "방향 정리",
+            "categoryId": "plan",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 100,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-1",
+            "title": "사용자 흐름 설계",
+            "categoryId": "plan",
+            "assigneeIds": ["design"],
+            "duration": 3,
+            "progress": 60,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-2",
+            "title": "화면 디자인",
+            "categoryId": "build",
+            "assigneeIds": ["design"],
+            "duration": 5,
+            "progress": 30,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-3",
+            "title": "첫 화면 만들기",
+            "categoryId": "build",
+            "assigneeIds": ["frontend"],
+            "duration": 4,
+            "progress": 20,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-4",
+            "title": "로그인과 내 공간",
+            "categoryId": "build",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 5,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-5",
+            "title": "공유 링크 연결",
+            "categoryId": "build",
+            "assigneeIds": ["backend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-6",
+            "title": "모바일 사용성 점검",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-7",
+            "title": "함께 써 보고 개선하기",
+            "categoryId": "launch",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 4,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-8",
+            "title": "출시 준비",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          }
+        ],
+        "leaves": [],
+        "holidays": [],
+        "isExample": true,
+        "allowOverlap": true
+      },
+      "schedule": {
+        "demo-0": {
+          "start": "2026-09-14",
+          "end": "2026-09-15",
+          "dates": ["2026-09-14", "2026-09-15"]
+        },
+        "demo-1": {
+          "start": "2026-09-14",
+          "end": "2026-09-16",
+          "dates": ["2026-09-14", "2026-09-15", "2026-09-16"]
+        },
+        "demo-2": {
+          "start": "2026-09-14",
+          "end": "2026-09-18",
+          "dates": ["2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18"]
+        },
+        "demo-3": {
+          "start": "2026-09-14",
+          "end": "2026-09-17",
+          "dates": ["2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17"]
+        },
+        "demo-4": {
+          "start": "2026-09-14",
+          "end": "2026-09-18",
+          "dates": ["2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18"]
+        },
+        "demo-5": {
+          "start": "2026-09-14",
+          "end": "2026-09-16",
+          "dates": ["2026-09-14", "2026-09-15", "2026-09-16"]
+        },
+        "demo-6": {
+          "start": "2026-09-14",
+          "end": "2026-09-16",
+          "dates": ["2026-09-14", "2026-09-15", "2026-09-16"]
+        },
+        "demo-7": {
+          "start": "2026-09-14",
+          "end": "2026-09-17",
+          "dates": ["2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17"]
+        },
+        "demo-8": {
+          "start": "2026-09-14",
+          "end": "2026-09-15",
+          "dates": ["2026-09-14", "2026-09-15"]
+        }
+      }
+    },
+    {
+      "id": "rated",
+      "board": {
+        "name": "새로운 서비스 출시 · 나만의 체험",
+        "startDate": "2026-09-14",
+        "people": [
+          {
+            "id": "design",
+            "name": "디자인",
+            "color": "#D19B62",
+            "dailyMinutes": 360
+          },
+          {
+            "id": "frontend",
+            "name": "프론트엔드",
+            "color": "#5B8DEF",
+            "dailyMinutes": 360
+          },
+          {
+            "id": "backend",
+            "name": "백엔드",
+            "color": "#43A58F",
+            "dailyMinutes": 360
+          }
+        ],
+        "categories": [
+          {
+            "id": "plan",
+            "name": "기획"
+          },
+          {
+            "id": "build",
+            "name": "만들기"
+          },
+          {
+            "id": "launch",
+            "name": "출시"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "demo-0",
+            "title": "방향 정리",
+            "categoryId": "plan",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 100,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "design": 50,
+              "frontend": 50,
+              "backend": 50
+            }
+          },
+          {
+            "id": "demo-1",
+            "title": "사용자 흐름 설계",
+            "categoryId": "plan",
+            "assigneeIds": ["design"],
+            "duration": 3,
+            "progress": 60,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "design": 50
+            }
+          },
+          {
+            "id": "demo-2",
+            "title": "화면 디자인",
+            "categoryId": "build",
+            "assigneeIds": ["design"],
+            "duration": 5,
+            "progress": 30,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "design": 50
+            }
+          },
+          {
+            "id": "demo-3",
+            "title": "첫 화면 만들기",
+            "categoryId": "build",
+            "assigneeIds": ["frontend"],
+            "duration": 4,
+            "progress": 20,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "frontend": 50
+            }
+          },
+          {
+            "id": "demo-4",
+            "title": "로그인과 내 공간",
+            "categoryId": "build",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 5,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "frontend": 50,
+              "backend": 50
+            }
+          },
+          {
+            "id": "demo-5",
+            "title": "공유 링크 연결",
+            "categoryId": "build",
+            "assigneeIds": ["backend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "backend": 50
+            }
+          },
+          {
+            "id": "demo-6",
+            "title": "모바일 사용성 점검",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "design": 50,
+              "frontend": 50
+            }
+          },
+          {
+            "id": "demo-7",
+            "title": "함께 써 보고 개선하기",
+            "categoryId": "launch",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 4,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "frontend": 50,
+              "backend": 50
+            }
+          },
+          {
+            "id": "demo-8",
+            "title": "출시 준비",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "load": {
+              "design": 50,
+              "frontend": 50,
+              "backend": 50
+            }
+          }
+        ],
+        "leaves": [],
+        "holidays": [],
+        "isExample": true
+      },
+      "schedule": {
+        "demo-0": {
+          "start": "2026-09-14",
+          "end": "2026-09-15",
+          "dates": ["2026-09-14", "2026-09-15"]
+        },
+        "demo-1": {
+          "start": "2026-09-16",
+          "end": "2026-09-18",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18"]
+        },
+        "demo-2": {
+          "start": "2026-09-21",
+          "end": "2026-09-25",
+          "dates": ["2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25"]
+        },
+        "demo-3": {
+          "start": "2026-09-16",
+          "end": "2026-09-21",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21"]
+        },
+        "demo-4": {
+          "start": "2026-09-22",
+          "end": "2026-09-28",
+          "dates": ["2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28"]
+        },
+        "demo-5": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"]
+        },
+        "demo-6": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"]
+        },
+        "demo-7": {
+          "start": "2026-10-02",
+          "end": "2026-10-07",
+          "dates": ["2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07"]
+        },
+        "demo-8": {
+          "start": "2026-10-08",
+          "end": "2026-10-09",
+          "dates": ["2026-10-08", "2026-10-09"]
+        }
+      }
+    },
+    {
+      "id": "split-plan",
+      "board": {
+        "name": "새로운 서비스 출시 · 나만의 체험",
+        "startDate": "2026-09-14",
+        "people": [
+          {
+            "id": "design",
+            "name": "디자인",
+            "color": "#D19B62"
+          },
+          {
+            "id": "frontend",
+            "name": "프론트엔드",
+            "color": "#5B8DEF"
+          },
+          {
+            "id": "backend",
+            "name": "백엔드",
+            "color": "#43A58F"
+          }
+        ],
+        "categories": [
+          {
+            "id": "plan",
+            "name": "기획"
+          },
+          {
+            "id": "build",
+            "name": "만들기"
+          },
+          {
+            "id": "launch",
+            "name": "출시"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "demo-0",
+            "title": "방향 정리",
+            "categoryId": "plan",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 100,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "allocations": [
+              {
+                "id": "alloc-b7b0e860-96e8-478f-a430-25a628a1d5fc",
+                "assigneeIds": ["design"],
+                "duration": 2,
+                "earliestStart": "2026-09-14"
+              },
+              {
+                "id": "alloc-00b446a6-a757-4323-af7e-265f8d8b112c",
+                "assigneeIds": ["frontend"],
+                "duration": 2,
+                "earliestStart": "2026-09-14"
+              },
+              {
+                "id": "alloc-512e0120-86e9-4aa3-8998-f061c0b61299",
+                "assigneeIds": ["backend"],
+                "duration": 2,
+                "earliestStart": "2026-09-14"
+              }
+            ]
+          },
+          {
+            "id": "demo-1",
+            "title": "사용자 흐름 설계",
+            "categoryId": "plan",
+            "assigneeIds": ["design"],
+            "duration": 3,
+            "progress": 60,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-2",
+            "title": "화면 디자인",
+            "categoryId": "build",
+            "assigneeIds": ["design"],
+            "duration": 5,
+            "progress": 30,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-3",
+            "title": "첫 화면 만들기",
+            "categoryId": "build",
+            "assigneeIds": ["frontend"],
+            "duration": 4,
+            "progress": 20,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-4",
+            "title": "로그인과 내 공간",
+            "categoryId": "build",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 5,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "allocations": [
+              {
+                "id": "alloc-73586824-5257-484d-ac5e-13f2fde89c9f",
+                "assigneeIds": ["frontend"],
+                "duration": 5,
+                "earliestStart": "2026-09-22"
+              },
+              {
+                "id": "alloc-81e8000b-6417-49b9-af8d-4768f3efb874",
+                "assigneeIds": ["backend"],
+                "duration": 5,
+                "earliestStart": "2026-09-22"
+              }
+            ]
+          },
+          {
+            "id": "demo-5",
+            "title": "공유 링크 연결",
+            "categoryId": "build",
+            "assigneeIds": ["backend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-6",
+            "title": "모바일 사용성 점검",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend"],
+            "duration": 3,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "allocations": [
+              {
+                "id": "alloc-384dd0ae-349d-4b95-9d43-87f320ce990c",
+                "assigneeIds": ["design"],
+                "duration": 3,
+                "earliestStart": "2026-09-29"
+              },
+              {
+                "id": "alloc-4f3b6601-8198-4875-8ab0-2fada92d04d0",
+                "assigneeIds": ["frontend"],
+                "duration": 3,
+                "earliestStart": "2026-09-29"
+              }
+            ]
+          },
+          {
+            "id": "demo-7",
+            "title": "함께 써 보고 개선하기",
+            "categoryId": "launch",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 4,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "allocations": [
+              {
+                "id": "alloc-7d9a83b3-7974-45bb-b294-37ea22c3b0b2",
+                "assigneeIds": ["frontend"],
+                "duration": 4,
+                "earliestStart": "2026-10-02"
+              },
+              {
+                "id": "alloc-e1697769-0c87-418c-af34-5e7d7f8bca35",
+                "assigneeIds": ["backend"],
+                "duration": 4,
+                "earliestStart": "2026-10-02"
+              }
+            ]
+          },
+          {
+            "id": "demo-8",
+            "title": "출시 준비",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "progress": 0,
+            "earliestStart": "2026-09-14",
+            "notes": "",
+            "code": "",
+            "type": "기타",
+            "allocations": [
+              {
+                "id": "alloc-443c47f8-8be7-413c-8b19-fda5f92399c8",
+                "assigneeIds": ["design"],
+                "duration": 2,
+                "earliestStart": "2026-10-08"
+              },
+              {
+                "id": "alloc-13b7f694-1411-45ea-97fb-c15ba69b8ef0",
+                "assigneeIds": ["frontend"],
+                "duration": 2,
+                "earliestStart": "2026-10-08"
+              },
+              {
+                "id": "alloc-a0e53227-4e68-42eb-9ee8-d3bec0fa7f22",
+                "assigneeIds": ["backend"],
+                "duration": 2,
+                "earliestStart": "2026-10-08"
+              }
+            ]
+          }
+        ],
+        "leaves": [],
+        "holidays": [],
+        "isExample": true,
+        "plan": [
+          {
+            "taskId": "alloc-b7b0e860-96e8-478f-a430-25a628a1d5fc",
+            "days": 2
+          },
+          {
+            "taskId": "alloc-00b446a6-a757-4323-af7e-265f8d8b112c",
+            "days": 2
+          },
+          {
+            "taskId": "alloc-512e0120-86e9-4aa3-8998-f061c0b61299",
+            "days": 2
+          },
+          {
+            "taskId": "alloc-81e8000b-6417-49b9-af8d-4768f3efb874",
+            "days": 5
+          },
+          {
+            "taskId": "demo-1",
+            "days": 3
+          },
+          {
+            "taskId": "demo-2",
+            "days": 5
+          },
+          {
+            "taskId": "demo-3",
+            "days": 4
+          },
+          {
+            "taskId": "alloc-73586824-5257-484d-ac5e-13f2fde89c9f",
+            "days": 5
+          },
+          {
+            "taskId": "demo-5",
+            "days": 3,
+            "notBefore": "2026-09-29"
+          },
+          {
+            "taskId": "alloc-384dd0ae-349d-4b95-9d43-87f320ce990c",
+            "days": 3,
+            "notBefore": "2026-09-29"
+          },
+          {
+            "taskId": "alloc-4f3b6601-8198-4875-8ab0-2fada92d04d0",
+            "days": 3
+          },
+          {
+            "taskId": "alloc-7d9a83b3-7974-45bb-b294-37ea22c3b0b2",
+            "days": 4
+          },
+          {
+            "taskId": "alloc-e1697769-0c87-418c-af34-5e7d7f8bca35",
+            "days": 4
+          },
+          {
+            "taskId": "alloc-443c47f8-8be7-413c-8b19-fda5f92399c8",
+            "days": 2,
+            "notBefore": "2026-10-08"
+          },
+          {
+            "taskId": "alloc-13b7f694-1411-45ea-97fb-c15ba69b8ef0",
+            "days": 2
+          },
+          {
+            "taskId": "alloc-a0e53227-4e68-42eb-9ee8-d3bec0fa7f22",
+            "days": 2
+          }
+        ]
+      },
+      "schedule": {
+        "demo-0": {
+          "start": "2026-09-14",
+          "end": "2026-09-15",
+          "dates": ["2026-09-14", "2026-09-15"],
+          "personDates": {
+            "design": ["2026-09-14", "2026-09-15"],
+            "frontend": ["2026-09-14", "2026-09-15"],
+            "backend": ["2026-09-14", "2026-09-15"]
+          }
+        },
+        "demo-1": {
+          "start": "2026-09-16",
+          "end": "2026-09-18",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18"]
+        },
+        "demo-2": {
+          "start": "2026-09-21",
+          "end": "2026-09-25",
+          "dates": ["2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25"]
+        },
+        "demo-3": {
+          "start": "2026-09-16",
+          "end": "2026-09-21",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21"]
+        },
+        "demo-4": {
+          "start": "2026-09-16",
+          "end": "2026-09-28",
+          "dates": [
+            "2026-09-16",
+            "2026-09-17",
+            "2026-09-18",
+            "2026-09-21",
+            "2026-09-22",
+            "2026-09-23",
+            "2026-09-24",
+            "2026-09-25",
+            "2026-09-28"
+          ],
+          "personDates": {
+            "frontend": ["2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28"],
+            "backend": ["2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22"]
+          }
+        },
+        "demo-5": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"]
+        },
+        "demo-6": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"],
+          "personDates": {
+            "design": ["2026-09-29", "2026-09-30", "2026-10-01"],
+            "frontend": ["2026-09-29", "2026-09-30", "2026-10-01"]
+          }
+        },
+        "demo-7": {
+          "start": "2026-10-02",
+          "end": "2026-10-07",
+          "dates": ["2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07"],
+          "personDates": {
+            "frontend": ["2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07"],
+            "backend": ["2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07"]
+          }
+        },
+        "demo-8": {
+          "start": "2026-10-08",
+          "end": "2026-10-09",
+          "dates": ["2026-10-08", "2026-10-09"],
+          "personDates": {
+            "design": ["2026-10-08", "2026-10-09"],
+            "frontend": ["2026-10-08", "2026-10-09"],
+            "backend": ["2026-10-08", "2026-10-09"]
+          }
+        }
+      }
+    },
+    {
+      "id": "python-seed",
+      "board": {
+        "name": "새로운 서비스 출시 · 함께 쓰는 체험 공간",
+        "startDate": "2026-09-14",
+        "people": [
+          {
+            "id": "design",
+            "name": "디자인",
+            "color": "#D19B62"
+          },
+          {
+            "id": "frontend",
+            "name": "프론트엔드",
+            "color": "#5B8DEF"
+          },
+          {
+            "id": "backend",
+            "name": "백엔드",
+            "color": "#43A58F"
+          }
+        ],
+        "categories": [
+          {
+            "id": "plan",
+            "name": "기획"
+          },
+          {
+            "id": "build",
+            "name": "만들기"
+          },
+          {
+            "id": "launch",
+            "name": "출시"
+          }
+        ],
+        "tasks": [
+          {
+            "id": "demo-0",
+            "title": "방향 정리",
+            "categoryId": "plan",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "earliestStart": "2026-09-14",
+            "progress": 100,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-1",
+            "title": "사용자 흐름 설계",
+            "categoryId": "plan",
+            "assigneeIds": ["design"],
+            "duration": 3,
+            "earliestStart": "2026-09-14",
+            "progress": 60,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-2",
+            "title": "화면 디자인",
+            "categoryId": "build",
+            "assigneeIds": ["design"],
+            "duration": 5,
+            "earliestStart": "2026-09-14",
+            "progress": 30,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-3",
+            "title": "첫 화면 만들기",
+            "categoryId": "build",
+            "assigneeIds": ["frontend"],
+            "duration": 4,
+            "earliestStart": "2026-09-14",
+            "progress": 20,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-4",
+            "title": "로그인과 내 공간",
+            "categoryId": "build",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 5,
+            "earliestStart": "2026-09-14",
+            "progress": 0,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-5",
+            "title": "공유 링크 연결",
+            "categoryId": "build",
+            "assigneeIds": ["backend"],
+            "duration": 3,
+            "earliestStart": "2026-09-14",
+            "progress": 0,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-6",
+            "title": "모바일 사용성 점검",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend"],
+            "duration": 3,
+            "earliestStart": "2026-09-14",
+            "progress": 0,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-7",
+            "title": "함께 써 보고 개선하기",
+            "categoryId": "launch",
+            "assigneeIds": ["frontend", "backend"],
+            "duration": 4,
+            "earliestStart": "2026-09-14",
+            "progress": 0,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          },
+          {
+            "id": "demo-8",
+            "title": "출시 준비",
+            "categoryId": "launch",
+            "assigneeIds": ["design", "frontend", "backend"],
+            "duration": 2,
+            "earliestStart": "2026-09-14",
+            "progress": 0,
+            "notes": "",
+            "code": "",
+            "type": "기타"
+          }
+        ],
+        "leaves": [],
+        "holidays": [],
+        "isExample": true
+      },
+      "schedule": {
+        "demo-0": {
+          "start": "2026-09-14",
+          "end": "2026-09-15",
+          "dates": ["2026-09-14", "2026-09-15"]
+        },
+        "demo-1": {
+          "start": "2026-09-16",
+          "end": "2026-09-18",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18"]
+        },
+        "demo-2": {
+          "start": "2026-09-21",
+          "end": "2026-09-25",
+          "dates": ["2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25"]
+        },
+        "demo-3": {
+          "start": "2026-09-16",
+          "end": "2026-09-21",
+          "dates": ["2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21"]
+        },
+        "demo-4": {
+          "start": "2026-09-22",
+          "end": "2026-09-28",
+          "dates": ["2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28"]
+        },
+        "demo-5": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"]
+        },
+        "demo-6": {
+          "start": "2026-09-29",
+          "end": "2026-10-01",
+          "dates": ["2026-09-29", "2026-09-30", "2026-10-01"]
+        },
+        "demo-7": {
+          "start": "2026-10-02",
+          "end": "2026-10-07",
+          "dates": ["2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07"]
+        },
+        "demo-8": {
+          "start": "2026-10-08",
+          "end": "2026-10-09",
+          "dates": ["2026-10-08", "2026-10-09"]
+        }
+      }
+    }
+  ]
+}

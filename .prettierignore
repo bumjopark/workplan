@@ -1,0 +1,14 @@
+# Generated, vendored or data files keep their exact bytes.
+node_modules/
+dist/
+test-results/
+playwright-report/
+.local/
+data/
+package-lock.json
+*.md
+*.html
+*.sql
+shared/
+public/
+server/common_passwords.txt

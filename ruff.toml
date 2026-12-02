@@ -1,0 +1,11 @@
+line-length = 120
+target-version = "py312"
+extend-exclude = [".local", "data", "node_modules", "test-results"]
+
+[format]
+# Files mix quote styles; formatting must not rewrite every string.
+quote-style = "preserve"
+
+[lint]
+# Undefined names, unused imports or variables, and syntax errors.
+select = ["F", "E9"]

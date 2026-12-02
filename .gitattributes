@@ -1,0 +1,2 @@
+# Keep the Windows CSV encoding and CRLF bytes used by the import regression test.
+tests/fixtures/import-cp949.csv binary
